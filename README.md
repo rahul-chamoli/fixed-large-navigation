@@ -2,8 +2,8 @@
 
 A permanent, extra-large, high-contrast 3-button Android navigation bar (**BACK**, **HOME**, **APPS**) designed specifically for elderly parents and people with low vision or **diabetic retinopathy**.
 
-![Senior Navigation Bar Preview](screenshot.png)
-*(Note: Upload a real photo of your phone running the bar as `screenshot.png` in this repository)*
+
+
 
 ---
 
